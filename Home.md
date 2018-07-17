@@ -3,7 +3,7 @@
 🕐 Weekly meeting (Mondays - 13:00 UTC) [on hangouts](https://hangouts.google.com/hangouts/_/calendar/ODJkajBpczc0NHJxNWd0MnAybjJmNTY5cWtAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ.6j7d7c6k2hgl8o3ka9oljcpk0g?authuser=0). 📞 
 
 ## 📆  2018/07/16 📆 
-**attendees:** [Matheus](https://github.com/mtsalenc), [Jaynti](https://github.com/jdkanani), [Anurag](https://github.com/anurag-arjun), [Sandeep](https://github.com/sandeepnailwal), [Sami](https://github.com/mrsmkl), [Esteban](https://github.com/eordano), [Alex](https://github.com/sunify), [Kosta](https://github.com/troggy), [Johba](https://github.com/johannbarbie/) 
+**attendees:** [Matheus](https://github.com/mtsalenc), [Jaynti](https://github.com/jdkanani), Vaibhav, Ashish, [Sami](https://github.com/mrsmkl), [Esteban](https://github.com/eordano), [Alex](https://github.com/sunify), [Kosta](https://github.com/troggy), [Johba](https://github.com/johannbarbie/) 
 
 ### Introductions:
 - [Matheus](https://github.com/mtsalenc) ✋ 
@@ -12,7 +12,7 @@
   - Liveliness is a problem / looking at Swarm to fix availability problem.  
 
 ### Updates:
-- [Jaynti](https://github.com/jdkanani) + [Anurag](https://github.com/anurag-arjun) + [Sandeep](https://github.com/sandeepnailwal) => **Digested Computation**  💡 
+- [Jaynti](https://github.com/jdkanani) => **Digested Computation**  💡 
   - Integrate VM state hashing into execution after each op-code.  
   - Commit merkle tree of all steps with block to root chain.  
   => Allows to do direct challenges without binary search. 🎉   
