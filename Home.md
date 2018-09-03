@@ -2,6 +2,19 @@
 
 🕐 Weekly meeting (Mondays - 13:00 UTC) [call doc](https://hackmd.io/s/BkAX4LlEm). 📞 
 
+## 📆  2018/09/03 📆 
+**attendees:** [Jaynti](https://github.com/jdkanani), [Sami](https://github.com/mrsmkl), [Esteban](https://github.com/eordano), [Johba](https://github.com/johannbarbie/)
+
+### Updates:
+- [Jaynti] updates on hydrated state op-code execution, see [PR](https://github.com/parsec-labs/solevm-truffle/pull/9).
+- [Kosta] Only storage tests left. Written the implementation (not committed) but hit out of gas again. see [PR](https://github.com/parsec-labs/solevm-truffle/pull/5).
+
+### Questions:
+- [Esteban] move meeting to 1 hours earlier ✅ 
+- [Johann/Jaynti] how can state be exited?
+  => Johann will write design for `exitable state object` and share with others.
+
+
 ## 📆  2018/07/24 📆 
 **attendees:** [Jaynti](https://github.com/jdkanani), [Vaibhav](https://github.com/vaibhavchellani),[Sami](https://github.com/mrsmkl), [Alex](https://github.com/sunify), [Johba](https://github.com/johannbarbie/) 
 
