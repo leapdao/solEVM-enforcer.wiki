@@ -6,8 +6,8 @@
 **attendees:** [Jaynti](https://github.com/jdkanani), [Sami](https://github.com/mrsmkl), [Esteban](https://github.com/eordano), [Johba](https://github.com/johannbarbie/)
 
 ### Updates:
-- [Jaynti] updates on hydrated state op-code execution, see [PR](https://github.com/parsec-labs/solevm-truffle/pull/9).
-- [Kosta] Only storage tests left. Written the implementation (not committed) but hit out of gas again. see [PR](https://github.com/parsec-labs/solevm-truffle/pull/5).
+- [Jaynti] updates on hydrated state op-code execution, see [PR 9](https://github.com/parsec-labs/solevm-truffle/pull/9).
+- [Kosta] Only storage tests left. Written the implementation (not committed) but hit out of gas again. see [PR 5](https://github.com/parsec-labs/solevm-truffle/pull/5).
 
 ### Questions:
 - [Esteban] move meeting to 1 hours earlier ✅ 
